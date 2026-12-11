@@ -1,0 +1,9 @@
+{
+  "name": "study-grove",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A calm, practical study toolkit for students.",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  }
+}
